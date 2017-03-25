@@ -1,0 +1,13 @@
+Source: [web graphyx](http://www.webgraphyx.com/read-on-for-crucial-website-design-advice/) It is tempting to go all out and think that you can be a professional in web design. However, of the many who hope to become great, few will take time to learn the skills that they must possess in order to become a master at web design. This article will focus on some of those skills and help to get you started on the right path toward web design success.
+
+One critical part of great web design is ease of navigation. Place your links so they can be found easily. Another way to provide easy navigation is to incorporate menus. Make sure you have links back to your main pages accessible on every single page of your website; that way, visitors are able to always get around.
+
+Functional websites work out for all visitors, regardless of their browser, so it’s essential that your website is tested across all the major platforms. Even though your website may display perfectly on Internet Explorer, this doesn’t mean that it will look the same on Chrome, Safari, or Firefox. Prior to going live with your website, see how your pages look on every popular browser.
+
+Make sure that you get rid of any material that is outdated on your site. If you’re talking about events that happened a year ago, you are behind the times. Viewers want to know that they are getting up-to-date information, and lack of attention in removing old products will not install this faith. Establish a schedule to update your website, and get rid of the content that is no longer relevant.
+
+Use best backgrounds for your site. Backgrounds that include animations or intricate patterns often make it very difficult to read important text content. Make your site easy to read by choosing a background that complements the design of your website and doesn’t overwhelm it.
+
+Do not use JavaScript too much. While it may offer many different ways to create a more transparent and responsive website, it can pose difficulties for some visitors. All web browsers vary, and each one releases new versions on a regular basis. They might not have the latest edition of the browser. Not all computer users keep JavaScript running on their internet browsers. These both could keep users from getting to your website.
+
+This article should have given you a clear indication of what you’ll need to know to create great website which will reap you massive profits. Web design can be a great endeavor to make money, may it be for your personal business or for other people.
